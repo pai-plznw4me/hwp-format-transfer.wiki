@@ -13,7 +13,7 @@
 
 
 <br></br>
-### 5개 folder의 Description
+### 5개 folder Description
 
 | filename | Description                                                  |
 | :------: | ------------------------------------------------------------ |
