@@ -1,4 +1,7 @@
 # odt 구성도
+
+아래와 같이 2개의 폴더와 4가지 xml파일로 구성
+
 <img width="698" alt="image" src="https://user-images.githubusercontent.com/90737305/182863468-43bd8318-46dc-49d9-a7d8-18486c79e7d2.png">
 <br></br>
 
