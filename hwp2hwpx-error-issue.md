@@ -1,5 +1,3 @@
-## hwp2hwpx api issue
-
 1. 한/글은 api를 활용해 한/글을 자동화 할 수 있게 하는 OpenAPI를 제공하고 있고  
 **javascript**와 **C++** 언어로 api를 지원하고 있었음  
 2. 한/글 api는 Action기반의 api로 ActiveX가 필요함
