@@ -18,6 +18,22 @@ convert api는 아래와 같이 1, 2, 3 과정을 하나의 Job으로 묶어서 
 cloudconvert는 위와 같은 방식으로 하루에 25분정도 무료로 사용 가능하며 그 이외의 전환 비용은 지불해야 한다.  
 지불비용은 파일 개수당 부과되는 것이 아닌 사용시간별로 부여되게 된다.
 
+## api 사용법
+
+아래 그림처럼 cloudconvert 맨 처음에 configure method를 통해 api_key를 할당하면 사용 가능하다.
+
+![image](https://user-images.githubusercontent.com/90737305/184049376-369a89aa-e809-4a24-9af8-ef2e41004ee1.png)
+
+api 세부 사항은 아래 링크에  들어가면 볼 수 있고  
+[cloudconvert api documentation](https://cloudconvert.com/api/v2)
+
+api key 발급은 아래 링크를 들어가면 받을 수 있다
+
+<img width="300" alt="image" src="https://user-images.githubusercontent.com/90737305/184049237-2f13c97c-2f91-44bd-a6a9-df999f0769b9.png">  
+
+[api 발급](https://cloudconvert.com/dashboard/api/v2/keys)  
+
+
 ## code 실행
 ###
 config.json
