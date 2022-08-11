@@ -1,6 +1,6 @@
 
 ### cloudconvert api Description
-cloud convert는 온라인 변환기이며, 거의 모든 형식의 문서 변환을 지원해준다.
+cloud convert는 온라인 변환기이며, 거의 모든 형식의 문서 변환을 지원해 준다.
 
 ### cloudconvert의 파일 변환 방식
 
