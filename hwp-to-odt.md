@@ -44,4 +44,11 @@ config.json
 }
 ```
 아래  링크를 통해 config file에 api key와 ip주소를 추가하고  실행 시키면 hwp변환이 가능하다.  
+```
+git clone https://github.com/pythonzz0622/hwp2odt.git
+# cloudconvert server에 dataset을 url로 넘겨주기 위한 flask server실행
+python source/server.py
+# file 변환 코드 hwp to odt 
+python source/hwp2odt.py --file_name="test.hwp" --output_dir="output" 
+```
 https://github.com/pythonzz0622/hwp2odt
